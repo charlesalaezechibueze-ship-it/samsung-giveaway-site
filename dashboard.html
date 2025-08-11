@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - FitTrack</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">FitTrack</a>
+            <ul>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="log_workout.html">Log Workout</a></li>
+                <li><a href="#">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="dashboard">
+            <h1>Your Dashboard</h1>
+            <div class="metrics">
+                <div class="metric">
+                    <h2>Workouts</h2>
+                    <p>12</p>
+                </div>
+                <div class="metric">
+                    <h2>Time Spent</h2>
+                    <p>8h 30m</p>
+                </div>
+                <div class="metric">
+                    <h2>Calories Burned</h2>
+                    <p>3500</p>
+                </div>
+            </div>
+            <div class="progress-chart">
+                <h2>Your Progress</h2>
+                <!-- Chart will be rendered here by JavaScript -->
+                <canvas id="progressChart"></canvas>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 FitTrack. All rights reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
