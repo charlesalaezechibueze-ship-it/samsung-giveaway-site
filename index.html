@@ -1,138 +1,133 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>Samsung Exclusive Giveaway</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
-<style>
-  *,*::before,*::after{box-sizing:border-box} body,h1,h2,p{margin:0}
-  :root{
-    --bg1:#000428; --bg2:#004e92; --blue1:#00c6ff; --blue2:#0072ff;
-    --glass:rgba(255,255,255,.06); --stroke:rgba(255,255,255,.14);
-    --text:#fff; --muted:rgba(255,255,255,.65);
-    --r:16px; --shadow:0 10px 40px rgba(0,0,0,.35);
-  }
-  body{
-    font-family:Inter,system-ui,Arial,Helvetica,sans-serif;
-    color:var(--text);
-    background:linear-gradient(140deg,var(--bg1),var(--bg2));
-    background-size:300% 300%; animation:bg 16s ease infinite;
-    -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
-  }
-  @keyframes bg{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
-  .wrap{max-width:1100px;margin:0 auto;padding:28px}
+<html>
+  <head>
+    <link rel="preconnect" href="https.google.com/" crossorigin="" />
+    <link
+      rel="stylesheet"
+      as="style"
+      onload="this.rel='stylesheet'"
+      href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Work+Sans%3Awght%40400%3B500%3B700%3B900"
+    />
 
-  header{padding:42px 0 24px; text-align:center; opacity:0; transform:translateY(-18px); animation:up .8s ease forwards}
-  @keyframes up{to{opacity:1; transform:none}}
-  .hero{
-    position:relative; overflow:hidden; border-radius:var(--r);
-    background:radial-gradient(1200px 600px at 75% -10%, rgba(0,198,255,.25), transparent 60%),
-               linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
-    border:1px solid var(--stroke); box-shadow:var(--shadow);
-    padding:clamp(28px,6vw,64px);
-  }
-  .hero-title{
-    font-size:clamp(28px,4.5vw,56px); font-weight:800; line-height:1.05; letter-spacing:-.02em;
-    background:linear-gradient(90deg,var(--blue1),var(--blue2));
-    -webkit-background-clip:text; -webkit-text-fill-color:transparent; margin-bottom:10px;
-  }
-  .hero-sub{color:var(--muted); font-size:clamp(14px,1.5vw,18px)}
-  .date{display:inline-block; margin-top:16px; padding:10px 14px; border-radius:12px;
-        border:1px solid var(--stroke); background:rgba(255,255,255,.05); backdrop-filter:blur(8px)}
+    <title>Samsung Giveaway</title>
+    <link rel="icon" type="image/x-icon" href="data:image/x-icon;base64," />
 
-  .orb{position:absolute; right:-80px; top:-80px; width:320px; height:320px; border-radius:50%;
-       background:radial-gradient(circle at 30% 30%, rgba(0,198,255,.8), rgba(0,114,255,.4) 45%, transparent 60%);
-       filter:blur(10px); animation:float 7s ease-in-out infinite}
-  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(14px)}}
-
-  .grid{display:grid; gap:18px; grid-template-columns:repeat(12,1fr); margin-top:18px}
-  .card{background:var(--glass); border:1px solid var(--stroke); border-radius:var(--r);
-        padding:20px; box-shadow:var(--shadow); opacity:0; transform:translateY(20px); animation:up .8s ease forwards}
-  .stat h2{font-size:clamp(22px,3vw,36px); margin:0;
-           background:linear-gradient(90deg,var(--blue1),var(--blue2));
-           -webkit-background-clip:text; -webkit-text-fill-color:transparent}
-  .stat p{color:var(--muted); margin-top:6px}
-
-  .btn{display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:14px 22px; width:100%;
-       border:none; border-radius:999px; cursor:pointer; background:linear-gradient(90deg,var(--blue1),var(--blue2));
-       color:#fff; font-weight:700; font-size:16px; box-shadow:0 0 16px rgba(0,114,255,.45);
-       transition:transform .2s ease, box-shadow .2s ease; animation:glow 2.2s ease-in-out infinite}
-  @keyframes glow{0%,100%{box-shadow:0 0 16px rgba(0,114,255,.45)}50%{box-shadow:0 0 30px rgba(0,114,255,.9)}}
-  .btn:hover{transform:translateY(-2px)}
-
-  form label{display:block; font-size:14px; margin:8px 0 6px; color:var(--muted)}
-  input[type="text"],input[type="email"]{width:100%; padding:12px 14px; border-radius:10px; border:1px solid var(--stroke);
-        background:rgba(255,255,255,.05); color:#fff; outline:none}
-  input:focus{border-color:rgba(0,114,255,.9); box-shadow:0 0 0 3px rgba(0,114,255,.25)}
-  .msg{display:none; margin-top:12px; padding:12px; border-radius:12px; background:rgba(0,0,0,.35); border:1px solid var(--stroke); color:#eaf7ff}
-
-  footer{color:var(--muted); text-align:center; padding:26px 0}
-
-  .col-12{grid-column:span 12}
-  @media(min-width:720px){.col-6{grid-column:span 6} .col-4{grid-column:span 4} .col-8{grid-column:span 8}}
-</style>
-</head>
-<body>
-  <div class="wrap">
-    <header>
-      <div class="hero">
-        <div class="orb" aria-hidden="true"></div>
-        <h1 class="hero-title">Samsung Exclusive Giveaway</h1>
-        <p class="hero-sub">Enter for a chance to win — premium devices, accessories, and limited offers.</p>
-        <div class="date">Start Date: <strong>_____</strong></div>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  </head>
+  <body>
+    <div
+      class="relative flex size-full min-h-screen flex-col bg-[#111418] dark group/design-root overflow-x-hidden"
+      style='--select-button-svg: url(&apos;data:image/svg+xml,%3csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2724px%27 height=%2724px%27 fill=%27rgb(156,171,186)%27 viewBox=%270 0 256 256%27%3e%3cpath d=%27M181.66,170.34a8,8,0,0,1,0,11.32l-48,48a8,8,0,0,1-11.32,0l-48-48a8,8,0,0,1,11.32-11.32L128,212.69l42.34-42.35A8,8,0,0,1,181.66,170.34Zm-96-84.68L128,43.31l42.34,42.35a8,8,0,0,0,11.32-11.32l-48-48a8,8,0,0,0-11.32,0l-48,48A8,8,0,0,0,85.66,85.66Z%27%3e%3c/path%3e%3c/svg%3e&apos;); font-family: "Work Sans", "Noto Sans", sans-serif;'
+    >
+      <div class="layout-container flex h-full grow flex-col">
+        <header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#283039] px-10 py-3">
+          <div class="flex items-center gap-4 text-white">
+            <div class="size-4">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6 6H42L36 24L42 42H6L12 24L6 6Z" fill="currentColor"></path></svg>
+            </div>
+            <h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">Samsung Giveaway</h2>
+          </div>
+          <div class="flex flex-1 justify-end gap-8">
+            <div class="flex items-center gap-9">
+              <a class="text-white text-sm font-medium leading-normal" href="#">Home</a>
+              <a class="text-white text-sm font-medium leading-normal" href="#">About</a>
+              <a class="text-white text-sm font-medium leading-normal" href="#">Prizes</a>
+              <a class="text-white text-sm font-medium leading-normal" href="#">Winners</a>
+              <a class="text-white text-sm font-medium leading-normal" href="#">Contact</a>
+            </div>
+            <button
+              class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#0d80f2] text-white text-sm font-bold leading-normal tracking-[0.015em]"
+            >
+              <span class="truncate">Apply</span>
+            </button>
+          </div>
+        </header>
+        <div class="gap-1 px-6 flex flex-1 justify-center py-5">
+          <div class="layout-content-container flex flex-col max-w-[920px] flex-1">
+            <div class="@container">
+              <div class="@[480px]:p-4">
+                <div
+                  class="flex min-h-[480px] flex-col gap-6 bg-cover bg-center bg-no-repeat @[480px]:gap-8 @[480px]:rounded-lg items-center justify-center p-4"
+                  style='background-image: linear-gradient(rgba(0, 0, 0, 0.1) 0%, rgba(0, 0, 0, 0.4) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuCbxTrr7iESUt2ySXX2YRB00cGuQal2sEk6TX6U0zGPGD9_pvTSWs7X-e4-vQNvbioAcQJIk7TRbEuEyhagQV1RMQeSnTWiWOkeGIiJYBUvQaMzywnUX3fLFTIqGNc_5-xMHyGcYtqkQq0JWDfOfggoFg8XYnBmlEos74gnXVDB5NDklg3exHq1QXTdJt0A-2AsypWd0z2u9eKgx6o2pDO9GyrCoSi65XId5HiJ6hJ9a8RtFtQCk7pQoW27p9sEFevS__VemCxu5OA");'
+                >
+                  <div class="flex flex-col gap-2 text-center">
+                    <h1
+                      class="text-white text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-5xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em]"
+                    >
+                      Win a Mercedes-Benz and Samsung S24 Ultra!
+                    </h1>
+                    <h2 class="text-white text-sm font-normal leading-normal @[480px]:text-base @[480px]:font-normal @[480px]:leading-normal">
+                      Enter the Samsung Giveaway for a chance to win a brand new Mercedes-Benz, the latest Samsung S24 Ultra, and a cash prize. Don't miss out on this incredible
+                      opportunity!
+                    </h2>
+                  </div>
+                  <button
+                    class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 @[480px]:h-12 @[480px]:px-5 bg-[#0d80f2] text-white text-sm font-bold leading-normal tracking-[0.015em] @[480px]:text-base @[480px]:font-bold @[480px]:leading-normal @[480px]:tracking-[0.015em]"
+                  >
+                    <span class="truncate">Apply Now</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="layout-content-container flex flex-col w-[360px]">
+            <h2 class="text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Registration</h2>
+            <div class="flex max-w-[480px] flex-wrap items-end gap-4 px-4 py-3">
+              <label class="flex flex-col min-w-40 flex-1">
+                <p class="text-white text-base font-medium leading-normal pb-2">Full Name</p>
+                <input
+                  placeholder="Enter your full name"
+                  class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-white focus:outline-0 focus:ring-0 border-none bg-[#283039] focus:border-none h-14 placeholder:text-[#9cabba] p-4 text-base font-normal leading-normal"
+                  value=""
+                />
+              </label>
+            </div>
+            <div class="flex max-w-[480px] flex-wrap items-end gap-4 px-4 py-3">
+              <label class="flex flex-col min-w-40 flex-1">
+                <p class="text-white text-base font-medium leading-normal pb-2">Email Address</p>
+                <input
+                  placeholder="Enter your email address"
+                  class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-white focus:outline-0 focus:ring-0 border-none bg-[#283039] focus:border-none h-14 placeholder:text-[#9cabba] p-4 text-base font-normal leading-normal"
+                  value=""
+                />
+              </label>
+            </div>
+            <div class="flex max-w-[480px] flex-wrap items-end gap-4 px-4 py-3">
+              <label class="flex flex-col min-w-40 flex-1">
+                <p class="text-white text-base font-medium leading-normal pb-2">Age</p>
+                <input
+                  placeholder="Enter your age"
+                  class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-white focus:outline-0 focus:ring-0 border-none bg-[#283039] focus:border-none h-14 placeholder:text-[#9cabba] p-4 text-base font-normal leading-normal"
+                  value=""
+                />
+              </label>
+            </div>
+            <div class="flex max-w-[480px] flex-wrap items-end gap-4 px-4 py-3">
+              <label class="flex flex-col min-w-40 flex-1">
+                <p class="text-white text-base font-medium leading-normal pb-2">Country</p>
+                <select
+                  class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-white focus:outline-0 focus:ring-0 border-none bg-[#283039] focus:border-none h-14 bg-[image:--select-button-svg] placeholder:text-[#9cabba] p-4 text-base font-normal leading-normal"
+                >
+                  <option value="" disabled selected>Select your country</option>
+                  <option value="USA">United States</option>
+                  <option value="CAN">Canada</option>
+                  <option value="GBR">United Kingdom</option>
+                  <option value="AUS">Australia</option>
+                  <option value="DEU">Germany</option>
+                  <option value="FRA">France</option>
+                </select>
+              </label>
+            </div>
+            <div class="flex px-4 py-3">
+              <button
+                class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 flex-1 bg-[#0d80f2] text-white text-base font-bold leading-normal tracking-[0.015em]"
+              >
+                <span class="truncate">Join</span>
+              </button>
+            </div>
+          </div>
+        </div>
       </div>
-    </header>
-
-    <section class="grid">
-      <div class="card col-6 stat" style="animation-delay:.12s">
-        <h2 id="approved">0</h2><p>Users Approved</p>
-      </div>
-      <div class="card col-6 stat" style="animation-delay:.22s">
-        <h2 id="pending">0</h2><p>Pending Approval</p>
-      </div>
-
-      <div class="card col-8" style="animation-delay:.28s">
-        <h2 style="margin:0 0 6px">Apply Now</h2>
-        <p class="hero-sub" style="margin-bottom:12px">Two fields. One tap. We’ll process your details and email you within 48 hours.</p>
-        <form id="form">
-          <label for="name">Full Name</label>
-          <input id="name" type="text" placeholder="e.g., Eze Daniel" required>
-          <label for="email">Email Address</label>
-          <input id="email" type="email" placeholder="e.g., you@example.com" required>
-          <button class="btn" type="submit">✨ Join Now</button>
-          <div id="msg" class="msg">✅ Your details are being processed. Because many people are applying, approval updates are sent by email within <b>2 days</b> (sometimes within a few hours).</div>
-        </form>
-      </div>
-
-      <div class="card col-4" style="animation-delay:.34s">
-        <h3 style="margin:0 0 8px">How it works</h3>
-        <p class="hero-sub">1) Fill the form<br>2) We review<br>3) If approved, you get a confirmation email.</p>
-        <hr style="border:0;border-top:1px solid var(--stroke); margin:14px 0">
-        <h3 style="margin:0 0 8px">Prizes</h3>
-        <p class="hero-sub">Galaxy S-series device, accessories bundle, and limited offers.</p>
-      </div>
-    </section>
-
-    <footer>© 2025 Promotional experience. Demo only.</footer>
-  </div>
-
-<script>
-  function countTo(id,target,duration=1400){
-    const el=document.getElementById(id); const t0=performance.now();
-    function tick(now){ const p=Math.min((now-t0)/duration,1); el.textContent=Math.floor(p*target).toLocaleString(); if(p<1) requestAnimationFrame(tick); }
-    requestAnimationFrame(tick);
-  }
-  window.addEventListener('load',()=>{
-    countTo('approved',1000000,1600);
-    countTo('pending',400,1200);
-  });
-  document.getElementById('form').addEventListener('submit',(e)=>{
-    e.preventDefault();
-    const btn=e.target.querySelector('button'); const msg=document.getElementById('msg');
-    btn.disabled=true; btn.style.opacity=.7; btn.textContent='Processing…';
-    setTimeout(()=>{ msg.style.display='block'; btn.disabled=false; btn.style.opacity=1; btn.textContent='✨ Join Now'; e.target.reset(); },900);
-  });
-</script>
-</body>
+    </div>
+  </body>
 </html>
